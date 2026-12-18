@@ -931,8 +931,8 @@ class Painter:
         font, margin = self.hud_font, round(HUD_MARGIN * self.k)
         line = round(font.get_linesize() * 1.25)
         lines = (
-            ("Com amor, caio", HUD_COLOR),
-            ("para Giovanna", HUD_DIM),
+            ("Com amor, Caio.", HUD_COLOR),
+            ("- para Giovanna Kelly ♥", HUD_DIM),
         )
         top = self.size[1] - margin - line * len(lines)
         for i, (s, color) in enumerate(lines):
