@@ -930,9 +930,10 @@ class Painter:
     def _draw_hud(self, angle: float, bloom: float, letters: int) -> None:
         font, margin = self.hud_font, round(HUD_MARGIN * self.k)
         line = round(font.get_linesize() * 1.25)
-        lines = ((USERNAME, HUD_COLOR),
-                 (f"rotation {angle % 360:06.2f}°   bloom {bloom:4.0%}", HUD_DIM),
-                 (f"letters {letters:,}", HUD_DIM))
+        lines = (
+            ("Com amor, caio", HUD_COLOR),
+            ("para Giovanna", HUD_DIM),
+        )
         top = self.size[1] - margin - line * len(lines)
         for i, (s, color) in enumerate(lines):
             self.canvas.blit(font.render(s, True, color), (margin, top + i * line))
